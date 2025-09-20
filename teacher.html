@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Teacher Dashboard - MCQ Test</title>
+  <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-firestore.js"></script>
+</head>
+<body>
+<h2>Teacher Dashboard - Building Electrification MCQ</h2>
+
+<label>Enter Password: </label>
+<input type="password" id="password">
+<button onclick="login()">Login</button>
+
+<div id="dashboard" style="display:none;">
+  <h3>Student Results</h3>
+  <table border="1" cellpadding="5">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Answers</th>
+        <th>Score</th>
+        <th>Time</th>
+      </tr>
+    </thead>
+    <tbody id="resultsTable"></tbody>
+  </table>
+</div>
+
+<script>
+const firebaseConfig = {
+  apiKey: "AIzaSyBOZE9wgzXnrSP0arKecQaXEyUmvIO3WFI",
+  authDomain: "mcq-test-4442c.firebaseapp.com",
+  projectId: "mcq-test-4442c",
+  storageBucket: "mcq-test-4442c.firebasestorage.app",
+  messagingSenderId: "563744801122",
+  appId: "1:563744801122:web:22ab0cb0fc183691176c3b"
+};
+
+const app = firebase.initializeApp(firebaseConfig);
+const db = firebase.firestore();
+
+// 🔑 Password changed here
+const TEACHER_PASSWORD = "Mcq321";
+
+function login() {
+  let pass = document.getElementById("password").value;
+  if (pass === TEACHER_PASSWORD) {
+    document.getElementById("dashboard").style.display = "block";
+    loadResults();
+  } else {
+    alert("Wrong password!");
+  }
+}
+
+async function loadResults() {
+  const table = document.getElementById("resultsTable");
+  table.innerHTML = "";
+
+  const querySnapshot = await db.collection("quizResults").orderBy("timestamp", "desc").get();
+  querySnapshot.forEach((doc) => {
+    let data = doc.data();
+    let answersText = JSON.stringify(data.answers);
+
+    let row = `<tr>
+      <td>${data.student}</td>
+      <td>${answersText}</td>
+      <td>${data.score}</td>
+      <td>${data.timestamp.toDate().toLocaleString()}</td>
+    </tr>`;
+    table.innerHTML += row;
+  });
+}
+</script>
+</body>
+</html>
