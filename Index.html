@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>MCQ Test - Building Electrification</title>
+  <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-firestore.js"></script>
+</head>
+<body>
+  <h2>Building Electrification MCQ Test</h2>
+  
+  <label>Enter Your Name: </label>
+  <input type="text" id="studentName" required><br><br>
+
+  <form id="quizForm">
+
+<!-- ---------------- 25 Questions ---------------- -->
+
+<p>1. Which switch is used for controlling a lamp from two locations?</p>
+<input type="radio" name="q1" value="SPST"> SPST<br>
+<input type="radio" name="q1" value="Two-way"> Two-way<br>
+<input type="radio" name="q1" value="DPST"> DPST<br>
+<input type="radio" name="q1" value="Series switch"> Series switch<br>
+
+<p>2. Which holder is used for ceiling mounting?</p>
+<input type="radio" name="q2" value="Pendent"> Pendent holder<br>
+<input type="radio" name="q2" value="Angle"> Angle holder<br>
+<input type="radio" name="q2" value="Bracket"> Bracket holder<br>
+<input type="radio" name="q2" value="Batten"> Batten holder<br>
+
+<p>3. Which switch is used for isolating the main supply?</p>
+<input type="radio" name="q3" value="Knife switch"> Knife switch<br>
+<input type="radio" name="q3" value="ICDP"> ICDP<br>
+<input type="radio" name="q3" value="ICTP"> ICTP<br>
+<input type="radio" name="q3" value="Rotary switch"> Rotary switch<br>
+
+<p>4. What type of switch is a pull switch?</p>
+<input type="radio" name="q4" value="Surface switch"> Surface switch<br>
+<input type="radio" name="q4" value="Pull switch"> Pull switch<br>
+<input type="radio" name="q4" value="Flush switch"> Flush switch<br>
+<input type="radio" name="q4" value="Intermediate switch"> Intermediate switch<br>
+
+<p>5. Which is a double pole switch?</p>
+<input type="radio" name="q5" value="SPST"> SPST<br>
+<input type="radio" name="q5" value="DPST"> DPST<br>
+<input type="radio" name="q5" value="Two-way"> Two-way<br>
+<input type="radio" name="q5" value="Series switch"> Series switch<br>
+
+<p>6. A bayonet cap lamp holder is abbreviated as?</p>
+<input type="radio" name="q6" value="BC"> BC<br>
+<input type="radio" name="q6" value="Edison"> Edison<br>
+<input type="radio" name="q6" value="Goliath"> Goliath<br>
+<input type="radio" name="q6" value="Pendent"> Pendent<br>
+
+<p>7. Tube light holders are usually of which type?</p>
+<input type="radio" name="q7" value="Swivel"> Swivel<br>
+<input type="radio" name="q7" value="Batten"> Batten<br>
+<input type="radio" name="q7" value="Angle"> Angle<br>
+<input type="radio" name="q7" value="Bracket"> Bracket<br>
+
+<p>8. What type of plug is commonly used in India?</p>
+<input type="radio" name="q8" value="Two-pin"> Two-pin<br>
+<input type="radio" name="q8" value="Three-pin"> Three-pin<br>
+<input type="radio" name="q8" value="Multi-pin"> Multi-pin<br>
+<input type="radio" name="q8" value="Universal"> Universal<br>
+
+<p>9. What is used to connect wires without soldering?</p>
+<input type="radio" name="q9" value="Adaptor"> Adaptor<br>
+<input type="radio" name="q9" value="Iron connector"> Iron connector<br>
+<input type="radio" name="q9" value="Ceiling rose"> Ceiling rose<br>
+<input type="radio" name="q9" value="Socket"> Socket<br>
+
+<p>10. A ceiling rose is used for?</p>
+<input type="radio" name="q10" value="Lamp holder"> Lamp holder<br>
+<input type="radio" name="q10" value="Switch"> Switch<br>
+<input type="radio" name="q10" value="Socket"> Socket<br>
+<input type="radio" name="q10" value="Adaptor"> Adaptor<br>
+
+<p>11. Main switch in domestic wiring is usually?</p>
+<input type="radio" name="q11" value="ICDP"> ICDP<br>
+<input type="radio" name="q11" value="ICTP"> ICTP<br>
+<input type="radio" name="q11" value="Knife switch"> Knife switch<br>
+<input type="radio" name="q11" value="Two-way switch"> Two-way switch<br>
+
+<p>12. Flush switch is mounted?</p>
+<input type="radio" name="q12" value="On surface"> On surface<br>
+<input type="radio" name="q12" value="Inside wall"> Inside wall<br>
+<input type="radio" name="q12" value="Pendant"> Pendant<br>
+<input type="radio" name="q12" value="Bracket"> Bracket<br>
+
+<p>13. Swivel lamp holders are used for?</p>
+<input type="radio" name="q13" value="Adjustable lamp"> Adjustable lamp<br>
+<input type="radio" name="q13" value="Tube light"> Tube light<br>
+<input type="radio" name="q13" value="Ceiling fan"> Ceiling fan<br>
+<input type="radio" name="q13" value="Socket"> Socket<br>
+
+<p>14. Bracket holder is mainly used for?</p>
+<input type="radio" name="q14" value="Wall lamp"> Wall lamp<br>
+<input type="radio" name="q14" value="Ceiling lamp"> Ceiling lamp<br>
+<input type="radio" name="q14" value="Tube light"> Tube light<br>
+<input type="radio" name="q14" value="Socket"> Socket<br>
+
+<p>15. Batten holder is used for?</p>
+<input type="radio" name="q15" value="Tube light"> Tube light<br>
+<input type="radio" name="q15" value="Wall lamp"> Wall lamp<br>
+<input type="radio" name="q15" value="Ceiling lamp"> Ceiling lamp<br>
+<input type="radio" name="q15" value="Socket"> Socket<br>
+
+<p>16. Two-pin plug is used for?</p>
+<input type="radio" name="q16" value="Appliances"> Appliances<br>
+<input type="radio" name="q16" value="High power"> High power<br>
+<input type="radio" name="q16" value="Heavy machinery"> Heavy machinery<br>
+<input type="radio" name="q16" value="Industrial"> Industrial<br>
+
+<p>17. Three-pin plug includes?</p>
+<input type="radio" name="q17" value="Live, Neutral, Earth"> Live, Neutral, Earth<br>
+<input type="radio" name="q17" value="Live, Neutral"> Live, Neutral<br>
+<input type="radio" name="q17" value="Live, Earth"> Live, Earth<br>
+<input type="radio" name="q17" value="Neutral, Earth"> Neutral, Earth<br>
+
+<p>18. Neutral link is used in?</p>
+<input type="radio" name="q18" value="Distribution box"> Distribution box<br>
+<input type="radio" name="q18" value="Socket"> Socket<br>
+<input type="radio" name="q18" value="Lamp holder"> Lamp holder<br>
+<input type="radio" name="q18" value="Adaptor"> Adaptor<br>
+
+<p>19. Bus-bar chamber contains?</p>
+<input type="radio" name="q19" value="Copper bars"> Copper bars<br>
+<input type="radio" name="q19" value="Switches"> Switches<br>
+<input type="radio" name="q19" value="Sockets"> Sockets<br>
+<input type="radio" name="q19" value="Lamp holders"> Lamp holders<br>
+
+<p>20. Distribution box is used for?</p>
+<input type="radio" name="q20" value="Wire connections"> Wire connections<br>
+<input type="radio" name="q20" value="Lamp mounting"> Lamp mounting<br>
+<input type="radio" name="q20" value="Socket fixing"> Socket fixing<br>
+<input type="radio" name="q20" value="Switch fixing"> Switch fixing<br>
+
+<p>21. Adaptor is used for?</p>
+<input type="radio" name="q21" value="Connecting multiple appliances"> Connecting multiple appliances<br>
+<input type="radio" name="q21" value="Single appliance"> Single appliance<br>
+<input type="radio" name="q21" value="Tube light"> Tube light<br>
+<input type="radio" name="q21" value="Lamp holder"> Lamp holder<br>
+
+<p>22. Iron connector is used for?</p>
+<input type="radio" name="q22" value="Wire joining"> Wire joining<br>
+<input type="radio" name="q22" value="Lamp fixing"> Lamp fixing<br>
+<input type="radio" name="q22" value="Socket fixing"> Socket fixing<br>
+<input type="radio" name="q22" value="Switch fixing"> Switch fixing<br>
+
+<p>23. Surface switch is mounted?</p>
+<input type="radio" name="q23" value="On wall surface"> On wall surface<br>
+<input type="radio" name="q23" value="Inside wall"> Inside wall<br>
+<input type="radio" name="q23" value="Ceiling"> Ceiling<br>
+<input type="radio" name="q23" value="Socket box"> Socket box<br>
+
+<p>24. Knife switch is mainly used for?</p>
+<input type="radio" name="q24" value="Main isolation"> Main isolation<br>
+<input type="radio" name="q24" value="Tube light"> Tube light<br>
+<input type="radio" name="q24" value="Lamp holder"> Lamp holder<br>
+<input type="radio" name="q24" value="Socket"> Socket<br>
+
+<p>25. Pendent holder is used for?</p>
+<input type="radio" name="q25" value="Ceiling lamp"> Ceiling lamp<br>
+<input type="radio" name="q25" value="Wall lamp"> Wall lamp<br>
+<input type="radio" name="q25" value="Tube light"> Tube light<br>
+<input type="radio" name="q25" value="Socket"> Socket<br>
+
+<br>
+<button type="submit">Submit Test</button>
+</form>
+
+<div id="result"></div>
+
+<script>
+const firebaseConfig = {
+  apiKey: "AIzaSyBOZE9wgzXnrSP0arKecQaXEyUmvIO3WFI",
+  authDomain: "mcq-test-4442c.firebaseapp.com",
+  projectId: "mcq-test-4442c",
+  storageBucket: "mcq-test-4442c.firebasestorage.app",
+  messagingSenderId: "563744801122",
+  appId: "1:563744801122:web:22ab0cb0fc183691176c3b"
+};
+
+const app = firebase.initializeApp(firebaseConfig);
+const db = firebase.firestore();
+
+const answerKey = {
+    q1: "Two-way", q2: "Pendent", q3: "ICDP", q4: "Pull switch", q5: "DPST",
+    q6: "BC", q7: "Batten", q8: "Three-pin", q9: "Iron connector", q10: "Lamp holder",
+    q11: "ICDP", q12: "Inside wall", q13: "Adjustable lamp", q14: "Wall lamp", q15: "Tube light",
+    q16: "Appliances", q17: "Live, Neutral, Earth", q18: "Distribution box", q19: "Copper bars",
+    q20: "Wire connections", q21: "Connecting multiple appliances", q22: "Wire joining",
+    q23: "On wall surface", q24: "Main isolation", q25: "Ceiling lamp"
+};
+
+document.getElementById("quizForm").addEventListener("submit", async function(e) {
+    e.preventDefault();
+    let name = document.getElementById("studentName").value;
+    let answers = {};
+    let score = 0;
+    let feedback = "<h3>Result:</h3>";
+
+    for (let q in answerKey) {
+        let selected = document.querySelector(`input[name="${q}"]:checked`);
+        let ans = selected ? selected.value : "Not Answered";
+        answers[q] = ans;
+
+        if (ans === answerKey[q]) {
+            score++;
+            feedback += `<p>Question ${q.slice(1)} ✅ Correct (${ans})</p>`;
+        } else {
+            feedback += `<p>Question ${q.slice(1)} ❌ Your Answer: ${ans} | Correct Answer: ${answerKey[q]}</p>`;
+        }
+    }
+
+    feedback += `<h4>Total Score: ${score}/25</h4>`;
+
+    await db.collection("quizResults").add({
+        student: name,
+        answers: answers,
+        score: score,
+        timestamp: new Date()
+    });
+
+    document.getElementById("result").innerHTML = feedback;
+});
+</script>
+</body>
+</html>
